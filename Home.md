@@ -1,4 +1,4 @@
-**Título: Diretrizes para Criação de Conteúdo Técnico na Plataforma DIO**
+**Diretrizes para Criação de Conteúdo Técnico na Plataforma DIO**
 
 **Introdução**
 
