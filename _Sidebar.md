@@ -1,4 +1,4 @@
-# My menu
+# DIO Wiki
 * [Home][home]
 * [Como gravar cursos][course]
 
